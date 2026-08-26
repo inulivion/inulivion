@@ -6,11 +6,7 @@ Backend engineer. Also dabbling in frontend & infrastructure. Building apps for 
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=java,spring,go,mysql,react,nextjs,tailwind,docker,cloudflare,git,github,githubactions&theme=dark)](https://skillicons.dev)
-
-## Most Used Languages
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=inulivion&layout=compact&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+[![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,typescript,react,nextjs,tailwind,swift,docker,cloudflare,git,github,githubactions&theme=dark)](https://skillicons.dev)
 
 ## Koneko Konekone
 
